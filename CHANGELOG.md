@@ -1,8 +1,14 @@
 # Changelog
 
-## Scanner 0.3.0 - prepared, not yet published
+## Scanner 0.3.0 and companion 2.3.0 - 2026-12-10
 
-Version numbers in the npm and Python packages are set to 0.3.0; the registries still serve 0.2.0 until this release is published. Includes the scanner changes listed under 2.2.0 below.
+Scanner 0.3.0 is released on [GitHub](https://github.com/KrasForge/unk-scanner/releases/tag/v2.3.0) only, as assets of companion release 2.3.0; the npm and PyPI packages remain at 0.2.0. Fresh installs from the release assets report 0.3.0. Includes the scanner changes listed under 2.2.0 below, among them the TypeScript and JSX fallback.
+
+Release assets (SHA-256):
+
+- `unk-scanner-0.3.0.tgz` (npm pack, shasum `06398ad354306f7937d372f19aa0cf4e1acd5b2a`): `f73b1c323a086e822a33b8b329cf67f8c907007be17cdfd5abd999d4494d69ea`
+- `unk_scanner-0.3.0-py3-none-any.whl`: `53c788b120afeff85ccb0eed25977724feadeb1385dac39470766298038b353d`
+- `unk_scanner-0.3.0.tar.gz`: `4d8b09b24bfa55f63ac96ec313c1af16274da4265fa9ff3ede9825f3c6fef4c8`
 
 - **Workspace configuration pass:** for each directory given, the scanner first reads the configuration an editor, coding agent or package manager acts on when the folder is opened, before any source file is parsed. Files are parsed as JSON with comments and never run. New rules: `config-folder-open-task`, `config-user-only-setting`, `config-settings-endpoint`, `config-mcp-server`, `config-devcontainer-command`, `config-agent-hook` and `config-package-lifecycle` (see `docs/rules.md`). `--no-config` turns the pass off. Configuration outcomes come first in JSON output and carry `parser: "jsonc"` and `config`, the path relative to the folder.
 

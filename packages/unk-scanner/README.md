@@ -7,7 +7,8 @@ Static JavaScript triage from the [UNK_DeadDrop investigation](https://krasforge
 Requires Node.js 22 or later.
 
 ```sh
-npm install --global unk-scanner@0.2.0 --ignore-scripts
+npm install --global unk-scanner@0.2.0 --ignore-scripts   # registry release
+npm install --global https://github.com/KrasForge/unk-scanner/releases/download/v2.3.0/unk-scanner-0.3.0.tgz --ignore-scripts   # 0.3.0, GitHub release only
 unk-scanner suspect.js > findings.json
 unk-scanner --format sarif --fail-on error src/ > results.sarif
 unk-scanner --help
