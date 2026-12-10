@@ -14,7 +14,7 @@ try {
   const [pack] = JSON.parse(npm('pack', '--workspace', 'unk-scanner', '--pack-destination', temp, '--json'));
   assert.deepEqual(pack.files.map(f => f.path).sort(), [
     'LICENSE', 'README.md', 'bin/unk-scanner.mjs', 'package.json',
-    'src/artifacts.mjs', 'src/bounded.mjs', 'src/child.mjs', 'src/cli.mjs', 'src/deobfuscate.mjs', 'src/evaluate.mjs',
+    'src/artifacts.mjs', 'src/bounded.mjs', 'src/child.mjs', 'src/cli.mjs', 'src/config.mjs', 'src/deobfuscate.mjs', 'src/evaluate.mjs',
     'src/inspect.mjs', 'src/isolate.mjs', 'src/loaders.mjs', 'src/rules/campaign-marker.mjs', 'src/rules/clipboard.mjs',
     'src/rules/electron.mjs', 'src/rules/index.mjs', 'src/rules/obfuscation.mjs', 'src/sarif.mjs',
   ].sort());

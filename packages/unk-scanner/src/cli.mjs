@@ -8,6 +8,7 @@ import { gunzipSync } from 'node:zlib';
 import { MAX_BYTES, SCHEMA_VERSION, builtinRules } from './inspect.mjs';
 import { ScannerPool, isolationProfile } from './isolate.mjs';
 import { toSarif } from './sarif.mjs';
+import { configRules, inspectWorkspace } from './config.mjs';
 const { version } = JSON.parse(await readFile(new URL('../package.json', import.meta.url), 'utf8'));
 
 const USAGE = `Usage: unk-scanner [options] [--] PATH...
@@ -17,6 +18,11 @@ Static JavaScript triage. Files are parsed in isolated processes and never
 executed. Directories are searched for .js, .mjs, .cjs, .jsx, .ts, .mts, .cts
 and .tsx files (not .d.ts); TypeScript and JSX are parsed with Babel in
 AST-only mode when Acorn rejects them.
+
+For each directory given, the configuration an editor, coding agent or
+package manager acts on when the folder is opened is read as JSON first:
+.vscode tasks and settings, MCP server files, dev-container commands, agent
+hooks and package.json lifecycle scripts. Nothing in it is run.
 
 Options:
   --format json|sarif      Output format (default json)
@@ -28,6 +34,7 @@ Options:
   --jobs N                 Parallel analysis processes (default up to 4)
   --strict                 Exit 2 if any file could not be analysed
   --gzip                   Decode one gzip-compressed input (8 MiB output limit)
+  --no-config              Skip the workspace configuration pass
 
 Exit 0: analysis completed. Exit 1: --fail-on threshold reached. Exit 2: error.
 Findings are review leads, not verdicts.
@@ -40,7 +47,7 @@ const DECLARATION = /\.d\.[cm]?ts$/i;
 const MAX_FILES = 100000;
 
 function parseArgs(args) {
-  const options = { format: 'json', failOn: 'none', rules: [], includeNodeModules: false, timeout: 10000, jobs: Math.min(4, cpus().length || 1), strict: false, gzip: false, paths: [] };
+  const options = { format: 'json', failOn: 'none', rules: [], includeNodeModules: false, timeout: 10000, jobs: Math.min(4, cpus().length || 1), strict: false, gzip: false, config: true, paths: [] };
   const value = (name, i) => {
     if (i >= args.length) throw new Error(`Missing value for ${name}`);
     return args[i];
@@ -58,6 +65,7 @@ function parseArgs(args) {
       case '--jobs': options.jobs = Number(value(arg, ++i)); break;
       case '--strict': options.strict = true; break;
       case '--gzip': options.gzip = true; break;
+      case '--no-config': options.config = false; break;
       default: throw new Error('Unknown option: ' + arg);
     }
   }
@@ -104,6 +112,7 @@ async function readBounded(path) {
 
 async function collect(paths, includeNodeModules) {
   const files = [];
+  const roots = [];
   let directory = false;
   const visit = async (path, top) => {
     if (files.length >= MAX_FILES) throw new Error(`More than ${MAX_FILES} files; narrow the paths`);
@@ -114,6 +123,7 @@ async function collect(paths, includeNodeModules) {
     }
     if (stat.isDirectory()) {
       directory = true;
+      if (top) roots.push(path);
       const entries = await readdir(path, { withFileTypes: true });
       entries.sort((a, b) => a.name.localeCompare(b.name));
       for (const entry of entries) {
@@ -126,7 +136,7 @@ async function collect(paths, includeNodeModules) {
     } else if (top) files.push({ path });
   };
   for (const path of paths) await visit(path, true);
-  return { files, directory };
+  return { files, directory, roots };
 }
 
 async function analyse(file, pool, gzip) {
@@ -174,7 +184,7 @@ export async function main(args) {
   }
   const options = parseArgs(args);
   const extraRules = await loadRuleMeta(options.rules);
-  const { files, directory } = await collect(options.paths, options.includeNodeModules);
+  const { files, directory, roots } = await collect(options.paths, options.includeNodeModules);
   if (options.gzip && (files.length !== 1 || directory)) throw new Error('--gzip accepts exactly one file');
   const single = files.length === 1 && !directory && options.format === 'json' && options.paths.length === 1;
   const pool = new ScannerPool({ size: Math.min(options.jobs, Math.max(1, files.length)), timeoutMs: options.timeout, ruleFiles: options.rules });
@@ -184,11 +194,17 @@ export async function main(args) {
   } finally {
     pool.close();
   }
+  if (options.config) {
+    // Configuration first: it is what runs before anyone reads the code.
+    const config = [];
+    for (const root of roots) config.push(...await inspectWorkspace(root));
+    outcomes = [...config, ...outcomes];
+  }
   if (single) {
     if (outcomes[0].error) throw new Error(outcomes[0].error);
     process.stdout.write(`${JSON.stringify(outcomes[0].result, null, 2)}\n`);
   } else if (options.format === 'sarif') {
-    const sarif = toSarif(outcomes, { rules: [...builtinRules, ...extraRules], version, isolation: isolationProfile() });
+    const sarif = toSarif(outcomes, { rules: [...configRules, ...builtinRules, ...extraRules], version, isolation: isolationProfile() });
     process.stdout.write(`${JSON.stringify(sarif, null, 2)}\n`);
   } else {
     process.stdout.write(`${JSON.stringify({

@@ -14,6 +14,7 @@ The tool came out of the [UNK_DeadDrop investigation](https://krasforge.github.i
 | `encrypted-loader` | error | Embedded encoded payload, decryption and a code-compiling sink (`Module._compile`, `vm`, `eval`, `Function`) linked together |
 | `child-process-hidden-script` | warning | A script launched from a temporary or `.vscode` directory |
 | `clipboard-write`, `clipboard-copy-override`, `obfuscated-string-indicator`, `campaign-marker` | note | Context: ordinary clipboard use, copy handlers, URLs and modules recovered from obfuscation, investigation markers |
+| `config-*` (from 0.3.0) | note to error | Configuration that runs when a folder is opened: folder-open editor tasks, workspace attempts to change Workspace Trust or automatic tasks, MCP servers, dev-container and agent-hook commands, and package lifecycle scripts. Read from the root of each directory scanned, before any source file |
 
 Every finding is a lead for review, not a verdict, and an empty report does not mean a file is safe. Severities were calibrated so that patterns legitimate software uses routinely stay below error. Across 143,153 files from the 2,500 most downloaded npm packages and 500 most downloaded Open VSX extensions, no error-level finding occurred ([benchmark](../BENCHMARK.md)). The [rule reference](rules.md) gives each rule's exact conditions.
 
@@ -138,7 +139,7 @@ Load your own rules with `--rule ./my-rule.mjs`. The isolated process may read o
 
 ## Limitations
 
-- **What it reads:** only `.js`, `.mjs`, `.cjs`, `.jsx`, `.ts`, `.mts`, `.cts` and `.tsx` files. Code that starts from configuration is out of scope: editor tasks, AI coding-agent hooks and rules, package lifecycle scripts and build files. So is code stored under a non-code file name, such as a font or image.
+- **What it reads:** `.js`, `.mjs`, `.cjs`, `.jsx`, `.ts`, `.mts`, `.cts` and `.tsx` files, and from 0.3.0 the configuration files at the root of each directory scanned: `.vscode/tasks.json` and `settings.json`, `.code-workspace` files, MCP server files, dev-container files, agent hook settings and `package.json`. Configuration in subfolders, agent rules written as prose, build files such as `binding.gyp`, and code stored under a non-code file name, such as a font or image, are out of scope. The configuration pass reads commands as text: it reports a task that runs a script, not what the script does.
 - **Parsing:** JavaScript is parsed with Acorn. When Acorn rejects a file, `@babel/parser` parses it in AST-only mode as TypeScript and/or JSX (by file extension, otherwise tried in turn), and the report's `parser` field records which was used. Flow and other dialects are not supported.
 - **Evaluation:** no general data flow or reachability. A finding in a function that is never called is still reported.
 - **String arrays:** recovery covers obfuscator.io-style plain, base64 and RC4 arrays. Arrays reached through reassignable `var` aliases are reported as unresolved.

@@ -1,5 +1,11 @@
 # Changelog
 
+## Scanner 0.3.0 - prepared, not yet published
+
+Version numbers in the npm and Python packages are set to 0.3.0; the registries still serve 0.2.0 until this release is published. Includes the scanner changes listed under 2.2.0 below.
+
+- **Workspace configuration pass:** for each directory given, the scanner first reads the configuration an editor, coding agent or package manager acts on when the folder is opened, before any source file is parsed. Files are parsed as JSON with comments and never run. New rules: `config-folder-open-task`, `config-user-only-setting`, `config-settings-endpoint`, `config-mcp-server`, `config-devcontainer-command`, `config-agent-hook` and `config-package-lifecycle` (see `docs/rules.md`). `--no-config` turns the pass off. Configuration outcomes come first in JSON output and carry `parser: "jsonc"` and `config`, the path relative to the folder.
+
 ## 2.2.0 - 2026-10-31
 
 This companion archive adds the scanner's TypeScript and JSX parsing, bypass-hardening work, and controlled rotation benchmark. The npm and PyPI releases remain at 0.2.0; the newer scanner changes in this archive have not been published to either registry.

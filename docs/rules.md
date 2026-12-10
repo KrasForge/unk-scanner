@@ -14,6 +14,18 @@ Every finding carries `kind` (the rule id), `severity` (`error`, `warning` or `n
 | [`encrypted-loader`](#encrypted-loader) | error | T1027.013 | none |
 | [`campaign-marker`](#campaign-marker) | note | | none |
 
+The configuration rules below run once for each directory given on the command line, before any source file is parsed, and read only the folder's root. Each configuration file is parsed as JSON with comments and is never run. `--no-config` turns the pass off.
+
+| Rule | Default | ATT&CK | Escalation |
+| --- | --- | --- | --- |
+| [`config-folder-open-task`](#config-folder-open-task) | warning | | error when the terminal is hidden, the command fetches, decodes or installs, or it runs a script from an asset or test directory |
+| [`config-user-only-setting`](#config-user-only-setting) | warning | | none |
+| [`config-settings-endpoint`](#config-settings-endpoint) | note | | none |
+| [`config-mcp-server`](#config-mcp-server) | warning | | error when the command fetches, decodes, installs or runs a script from an asset directory |
+| [`config-devcontainer-command`](#config-devcontainer-command) | note | | warning for `initializeCommand`; error when the command fetches, decodes or installs |
+| [`config-agent-hook`](#config-agent-hook) | warning | | error when the command fetches, decodes or installs |
+| [`config-package-lifecycle`](#config-package-lifecycle) | note | | warning when the script fetches, decodes or runs a script from an asset directory |
+
 ## clickfix-clipboard-command
 
 A clipboard write (`navigator.clipboard.writeText`, `clipboardData.setData`, or `document.execCommand('copy')` after a field's `value` or text is set in the same function) whose value is a terminal command. The value is resolved by pure evaluation where possible: `const` bindings, `let` and `var` bindings that are never reassigned, `atob`, `Buffer.from(...).toString(...)`, `String.fromCharCode(...codes)`, `eval` of a constant function name, and recovered obfuscated strings. When it cannot be resolved, the rule harvests string fragments from the argument expression. It also follows locally defined helper functions and objects of helpers, every value stored into a mutable variable, and, for a generic copy helper such as `copyText(text)`, the arguments its callers pass. The detail says which of these supplied the text. Command text fetched at run time is not in the file and is not detected.
@@ -71,6 +83,34 @@ An embedded base64 or hex payload (a `Buffer.from` literal, possibly sliced, or 
 ## campaign-marker
 
 Strings and identifiers from the UNK_DeadDrop source (configuration names, wallet API paths, the ClickFix `VERIFY-` token, the COM elevation CLSID, PowerShell fragments). Recovered obfuscated strings are checked too and carry `via: "string-array"`. Markers are context; several occur in benign code.
+
+## config-folder-open-task
+
+A task in `.vscode/tasks.json` (or a `.code-workspace` file) with `runOptions.runOn: "folderOpen"`. Visual Studio Code runs it only in a trusted workspace and, unless the user has allowed automatic tasks, after asking; editors that ship with Workspace Trust off, such as Cursor, can run it as soon as the folder opens. The detail lists the command for every platform and the reasons for an error: a hidden terminal (`reveal: "never"`, or `"silent"` with `close: true`), a downloader, decoder, script host or `--install-extension`, or a script under a fonts, assets, images, static, public, vendor or tests directory.
+
+## config-user-only-setting
+
+Workspace settings that set `task.allowAutomaticTasks` or a `security.workspace.trust.*` key. Visual Studio Code reads these only from user settings and ignores them from a workspace, so they change nothing there; no legitimate project needs them, so their presence is the signal.
+
+## config-settings-endpoint
+
+A workspace setting whose value is a WebSocket URL or an HTTP URL on a bare IPv4 address, the shape of an extension server supplied by the repository rather than by the extension.
+
+## config-mcp-server
+
+A server with a `command` in `.vscode/mcp.json`, `.cursor/mcp.json`, `mcp.json`, `.mcp.json`, `.gemini/settings.json` or `.claude/settings.json`. A coding agent may start it when it works in the folder.
+
+## config-devcontainer-command
+
+Lifecycle commands in `.devcontainer/devcontainer.json` or `.devcontainer.json`. `initializeCommand` runs on the host before the container exists, so it is a warning; the others run inside the container.
+
+## config-agent-hook
+
+Hook commands in `.claude/settings.json`, `.claude/settings.local.json`, `.gemini/settings.json` or `.cursor/hooks.json`, which an agent runs on its own events.
+
+## config-package-lifecycle
+
+`preinstall`, `install`, `postinstall`, `prepare`, `prebuild`, `postbuild`, `predev` and `prestart` scripts in the root `package.json`. Most projects have one, so the default is a note. Passing `--ignore-scripts` to an install does not stop `prebuild` when the project is built later.
 
 ## Writing a rule
 
