@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:4f83fabb7066dc9e7752f2d921c29fd4360c56f7aa46df8089edd6c807cf6d9e",
+  "claims": [
+    {
+      "id": "claim_cf34d66c0dd34e5fbd3f273e87dd355c",
+      "statement": "The wallet-agent rule requires an ELF header at offset zero and two of three wallet strings.",
+      "evidence": [
+        {
+          "resource": "repo://rules/yara/deaddrop_wallet_agent.yar#L19-L20",
+          "version": "repo-lines-v1:sha256:1f9594db10b049dab9ea8dc849ff9737541608b8843fb40cdc188ebe7eb106ee:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTkyNGUxNmE0ZDhjNDM3MTJmMTY0YjI2NTA3NjJkNzMzOTNjNjdiMTRhMTQ3NTRlODlmYTNhMWJjZjAzZjJlYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDAxNzE0MzM2MDA0OGE4NDFjNjcyYjk0YWQwYjZhMmVkMDA3MGYxMzgzYjk1YTk0YzA4ZTYzNTAwNzI2YWE0ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTk3NzFkYTQwY2FlYTA0OWMwMTBiOWMwYTRmN2M1ZDIwOWRjYTQ5Njc0MTlmNzEzODBhNmI0ZjNmYTY3M2E5YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c7298de8e05a46d0a6af3f89b681e894",
+      "statement": "The ClickFix lure rule applies only to files between 16 KB and 2 MB.",
+      "evidence": [
+        {
+          "resource": "repo://rules/yara/deaddrop_clickfix_lure.yar#L18-L20",
+          "version": "repo-lines-v1:sha256:da3b6b95ff268b588f48a05ce81f665ed265fa716112231eb3bf37a1dc7f8b6b:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTkyNGUxNmE0ZDhjNDM3MTJmMTY0YjI2NTA3NjJkNzMzOTNjNjdiMTRhMTQ3NTRlODlmYTNhMWJjZjAzZjJlYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNmQ2YjcyYjBiNjMwNTQ3MzNlN2JlMWYzZTM3MjNiMWRiYzY0YmYzMGFjZTA3MmE0OWY1ZTBmYTY4NzExZGFiOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzUwNDlmODhiMTU2YzVmYWYxN2ZkNjdmNmY4YWU4ODRjN2QyNTc4NjYzNDFkMzNjZGU4OTdmOWUzMjMwOTljMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDEyY2EzNDVjY2Y3NWJmOWMwODA2YmNlNjk1YmU4ZGU4MDhiNzk5ODQyNTFhN2E1NGQyMDJjZjYxMDFkZDQ1MSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d3f19ed57d994d6da97f58563737a91c",
+      "statement": "The replay tool limits object size, total bytes, member count and nesting depth.",
+      "evidence": [
+        {
+          "resource": "repo://tools/replay_yara.py#L27-L30",
+          "version": "repo-lines-v1:sha256:e163c6f3040af786694ef19a7bd9acf1af076ddc190c2cb29c19001666f17e33:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzUzMWE5ODRkNzVjMzAzNTk4OTg3YWIyNzBhZjQ2YTkyNWQ2MDhhYjhlNzgxYTcxM2E3ZDg3NDYyNTgxOTJkOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjIxZmVhMTJmMzJjNWRkZTRhMDYzMDA2MTkyZjdmYmNlY2M0ZmIwMjZhZTI3MTBlMjNiNTkxMWQwOWFmMTkwZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzcxYzFhZDIwOWY3N2U5YzhiNTFlNTVjMGRkODU1NWM3Yjk2ODhiMTUzNTc2YzljN2M5ZjRlNzI4NjU3NGM3MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWE2Yjc4NWM1YWU2MzVmMmNhNzI5MzBhZWY5MGU4M2YzYjYwZDc4YTJlOGEyMTgwOTI2YWJjNmYzNjM1OWQ2ZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_aea6460626694a33a765e01ccdbd12db",
+      "statement": "Skipped objects are counted and listed in the result.",
+      "evidence": [
+        {
+          "resource": "repo://tools/replay_yara.py#L221-L222",
+          "version": "repo-lines-v1:sha256:375c451df4fba1e32e838d7aa784993b728a6cb4391a5a74acb3bb0c6e7c73fb:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTllOWE4NjI0OThkOWNhMDZiZDU3YzAxMjRmOTRhN2QzMzk3ZjZmMmYxOGRiYmJiZDIzYTljN2QwMTdjMGU1MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTJmMWJiOWNmNDlmMmQwZjVjNmYyNjQzNzU2MTYzZjg2ZmYzNGZjODFkODZkZDVjYzkzYzdjODFlMWZhYTdiNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2M1MzFkZWU5NmM5MDdhN2Q0NzdjZGJhYTUzNzUyNmJjMjQ1Y2I0NmJkZDFlNWZkMTdmOWM5ZWVkODU0ZmJjYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGM4Nzc3MDdkMzEzMDEwM2VjMmMzYWU3YWEyYTRkZWFiNGM4ZThlNTdlY2IyYTYzNDZiYzVmYmNhYTRkYjM0ZSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:14:52.611Z"
+  }
+}

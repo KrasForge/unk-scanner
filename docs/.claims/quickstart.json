@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:414ea7d0efd268627ecc1c9a732e931b7b57a7db6bb97bedc8ffc302d8617e13",
+  "claims": [
+    {
+      "id": "claim_d7b3c84c10f54322b045032f5f39d7f0",
+      "statement": "With --strict any file that failed gives exit code 2; without it only when every file failed.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/cli.mjs#L215-L219",
+          "version": "repo-lines-v1:sha256:dc617eb14030745f79f4c5ce66873ab3645d190e93a53b049b38f3be8e2705e0:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmQxN2VhZTM1ZGIyYWU4N2Y2YWIxNmQ4MWMxZjMxYTJjM2M4M2YzMTljZjdjNmQyZjU5MTUzZGM5YzM5MWFhMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjdlNTc4OGQ1ZDlkNzNkMjRhODFkYmMwYTVhNzRiZmE4MmM5YzNiM2FmOTllNTJhZjc5NmU5MGI0NjhhOGEzZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDEzNGNiNGY2ZTNmMjc0NzQ1MmIzZmFmNzYzNTkwMDlmYTdlNzJlOWY0ODFhOGI5N2M2YmMxZDY4MTVhNmVkMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzUxZTZiMzQxZDc5N2M3ZWIzOGE1YmMwM2RjODBiMzI3OGNmYjQzMTUyMzQ2M2NiMWQyYTBkMDI2MDU0YjcxMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_214271fb166441d89ec8e944303fa85c",
+      "statement": "Directory scans skip symbolic links, .git and, by default, node_modules.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/cli.mjs#L130-L134",
+          "version": "repo-lines-v1:sha256:15b6ca62629bd1ccae4427ec1de0502d4a24faac896e2be19ee7ca72c6e07bbb:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2ZhNmNkNzg0YzNjZjc4Mzc4NDE5ZTNhZjU4ZmI2ZTIxODAyY2M4OWY0OWYzODkxYTVhYzI1NDE4YmMyMzI5ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWViNmYwYTcwZDBhN2UzODU2NWRmY2U1OGUzOTAyMWQ0ZTA4NWUzZDUxZjgzNzk0M2U1NzgwYjgzNzE0MDJmOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzJkZGQ3NGQ0NTkwYzFkNTA2MzRmMjIxOTgxZTQyZTRkNGQzMDg1NzE1MTI1YzgzMDU3ZWExNGYwYWE0NWM0MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDFjMjM4OThmMDRlMGQ3M2FjNGQ1YzAzZjlhYzNhNmYyMTFhOGIzMzUzNWU3N2Y3YjUxM2RkN2U0NTMwYWRmMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_cecf043329544e8ea09fbae329136fdd",
+      "statement": "The replay tool reports RAR files as unsupported and does not read their members.",
+      "evidence": [
+        {
+          "resource": "repo://tools/replay_yara.py#L121-L124",
+          "version": "repo-lines-v1:sha256:8be9f8593816b78e65a47390ff6a7a3f1fa630fe04e4622809364e2fe1e38db9:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDA0YWZhZTM4MzEyZjdkMWNiOWU3ODgwNWEyYWY2OTc5N2RiNWYzMTJlZmE3NmE5NzljNTE0ZTQ2OWY1YzdkNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWU3YmNkMzZlZjUzYjQ0NTIzZTY1ZTk4ZDE5NDQ5OTNlMGZmMTc0NmY1NTM2YzFhNTExNzQ2ZjNlMDFlNzU2ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTBlMDdlNDFlZWVjMjg3Y2JjOWQ4ZmMyODg1NjZlMTMzMDdjNGE2NWRlZjU2MTlmMTVhZDAyM2QxOWJlOTJlZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDJhODBlZDYxY2IyMWI5MmQ0OTA0MDA5MDQ0ZmE4NTg3YjU1OTE0YzAxODZlNWE0YjFmNGM0N2RhNTlmZDNkNyJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:14:52.611Z"
+  }
+}

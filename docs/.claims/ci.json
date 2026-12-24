@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:c1ab5af794cf25bd08cb1d057b6ee2cab4c6b0f32b5cf568aafcc311f6e7f686",
+  "claims": [
+    {
+      "id": "claim_87dc46b2bdae4ffe830e807efd8b6518",
+      "statement": "Files that failed are written as tool notifications, and an alert's fingerprint contains the hash of the file.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/sarif.mjs#L35-L40",
+          "version": "repo-lines-v1:sha256:422feed80cd992a819485320f5bede8832e530bd82f848681ad54594e3f8bb22:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDg2YTI1ZjM4YTNhYjQ5MDM2ZjYxNjQwOGQwNDc0NGNhMjVhOWEyNWE1M2QxYTU5YWE1NGU0Y2NhNDc5MDc4NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjNiNTRhNGViYzMwNGE1MzZlMzkwZmU0MWQxYzFhOWI4OTk4NWY3ODdjMWFiMjdhNmQ5OWIxZGUwNDg5NmUyMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjdhMjgyYmVjMjQ0N2U2OGVhZmU4ZTk1MzAzY2VjODQ3ZWNhNmYyNjM2ZTc4NzQ0NWJhZDYyMjdmOGE0ZDViMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWQ3MTkyMzY5ZjVkMWUxZDFhMDM1ZmUxNDdiYjlkMmVmOTRkOWU5OTZhOGExYzI3ZWYwNjNiNTdlNzhkYTQyZCJ9"
+        },
+        {
+          "resource": "repo://packages/unk-scanner/src/sarif.mjs#L58-L58",
+          "version": "repo-lines-v1:sha256:c79c2fb0ca6fc0795b715284d9619791da35ec67fd1aba53dcf5909d00d36cb6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzc5YzJmYjBjYTZmYzA3OTViNzE1Mjg0ZDk2MTk3OTFkYTM1ZWM2N2ZkMWFiYTUzZGNmNTkwOWQwMGQzNmNiNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzc5YzJmYjBjYTZmYzA3OTViNzE1Mjg0ZDk2MTk3OTFkYTM1ZWM2N2ZkMWFiYTUzZGNmNTkwOWQwMGQzNmNiNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWY1NjBiMmI2ZDgzYmE1MTEzZmU5ZWY0ZjNjMGM4NTE2ZTg5NGM3MTc1ZGEzZGMyMzU4MWZhYTMwNDY3ZTcxOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWI5ZTI5MzI2YzU5MTA4N2YyNzExZDE3NDNhNDA2YjJkOTljNTA5NTUwZmIwZDQ4ODRiNjk3ZTczYTQ5YzcyYSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:14:52.611Z"
+  }
+}

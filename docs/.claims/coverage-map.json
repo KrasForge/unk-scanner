@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:31f909ad01bb3e9f882da1130ccc55f376fee1aeaa203ffefebf362203ca3665",
+  "claims": [
+    {
+      "id": "claim_bf8602e90295438198d03e945d4b7c45",
+      "statement": "The exact-hash file compares the size and the SHA-256 of whole files.",
+      "evidence": [
+        {
+          "resource": "repo://rules/yara/exact_sample_hashes.yar#L14-L17",
+          "version": "repo-lines-v1:sha256:d28c2bdaebd16cf8f66cfcfeceed67134bfa07a9abd9cfd6496cacc351b03b74:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2I3MjI5MzJjNmNlNzY2MjlhYjQ0ODQ5OTUzNDUwNGQ1MmRhNGE4MmY2OGU2YTAzY2I3ZjEwOWRmZmU0OWY4YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTE4MGRiYzNlOGI1ZmVjYjIxMjYyZmY2ZjlhNDQ0Y2MxOGY5NTEyZDU0MDY2NjZhZTcwNjFmMDNjNWZmMjkxNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWJiZjJiNzRkZGQ0ODcxMTJjZjA0YzJlNzgzZTY3ZmE5MWQ1MDdlYjg3NjE4YmE4ZDdmYWU3MjE5MmYxODdjYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTcwM2EyZmIzMDcwNDgyNjkzYjQ2YTBhMGI0NjJhYWM2MzI4ZmY0ZjczY2U3ZTc2NjI1YzQwMjBhNzhmMDljYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_eb0872cd918f4d53bac4d9f598b3d791",
+      "statement": "Rules name this page or the detection notes in their metadata.",
+      "evidence": [
+        {
+          "resource": "repo://rules/yara/deaddrop_stage1_dropper.yar#L9-L9",
+          "version": "repo-lines-v1:sha256:5c08457c53350423e39b10b36c6c2aff9ced8e77a64c57e7079e9d709259454e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWMwODQ1N2M1MzM1MDQyM2UzOWIxMGIzNmM2YzJhZmY5Y2VkOGU3N2E2NGM1N2U3MDc5ZTlkNzA5MjU5NDU0ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWMwODQ1N2M1MzM1MDQyM2UzOWIxMGIzNmM2YzJhZmY5Y2VkOGU3N2E2NGM1N2U3MDc5ZTlkNzA5MjU5NDU0ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjc2N2E3NWFlMzY2NjA2OTc5N2Y2ZDZhNzMyNGRiYzZjYjViNTM5Yzk0MTkxZmVlNTNjMzQwYTRhOTc4NDdlMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmEyNDdmZmFkOTlmZTRmNDU1NjMwNjRhM2E3NWI5MWQ3MzhmOWVjOGZmY2YxYjU3NWZmODJlMjMyMmFhODY1ZiJ9"
+        },
+        {
+          "resource": "repo://rules/yara/deaddrop_wallet_agent.yar#L9-L9",
+          "version": "repo-lines-v1:sha256:247f3284af2eeb8f440a064e36c4ba711e36cc8d793ef1ea6dfc0ad20287264a:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjQ3ZjMyODRhZjJlZWI4ZjQ0MGEwNjRlMzZjNGJhNzExZTM2Y2M4ZDc5M2VmMWVhNmRmYzBhZDIwMjg3MjY0YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjQ3ZjMyODRhZjJlZWI4ZjQ0MGEwNjRlMzZjNGJhNzExZTM2Y2M4ZDc5M2VmMWVhNmRmYzBhZDIwMjg3MjY0YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjZlODAwNmMwYzBjZjJmNmQ0YzAyMDViMDU1MjMyYWVhN2ZiZDhlZTY3M2NiNjJlMTM2YTI4ZWU1OTJiNmNiYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzk5ZWIxZGUzYTNlZmQ2MjI4NWQ3NjU5ZTA2ZDBlOGI1OWY2YTg3MjYxOThiYzM2MGZkNDJkYTEyMzc1ZDE4ZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:14:52.611Z"
+  }
+}

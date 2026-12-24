@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:e6f260fdf479035b430e7e31e2e898dce14194fcb4de19f7e52a1486822043b2",
+  "claims": [
+    {
+      "id": "claim_2180c7fd645e402e9cfb7f7368f9c2aa",
+      "statement": "Acorn parses first, and Babel is tried only after Acorn rejects the source.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/inspect.mjs#L69-L96",
+          "version": "repo-lines-v1:sha256:26f8dfc33fa4743a1cc88fd4b4dd9c77b8741157814653f0f3615e33344e9169:eyJzZWxlY3RlZExpbmVDb3VudCI6MjgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIxYzdiZWFkMDBkZjM2YzQyYmFlMGMyMTc3ODg5MjU2OWU3NDllZjhkOTExYWFkMGY0NWMxMTBiMGU2ZjBmZjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNkMWUzMjZjYjFiNjIwOWJiMmQ0NmNmNjQzOTVmZmJmZjhkNmFmYzNhMTEyYjQwNDBjMTNmNjA1NjExMDFjYzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJkMDFmMzI4NzgzOTBhYmE1NzgxZjM1YWVjNWUyZGYwNTc0NWU4Y2U2ZDE3YzUwNDNjNDUzYmNjNjJjOTFkYzEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_ccd6e76e23324a5982aeaa46fd34c0f7",
+      "statement": "Evaluation stops at 48 levels or 20,000 steps.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/evaluate.mjs#L8-L9",
+          "version": "repo-lines-v1:sha256:72cdc63d889ee7b8c141cf069d5ed05e4d4cbc0c12d8af37f2aeb705499a4a4a:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTE0OTg0MjhjNzE5YzU1YzdmNDhkOGI1NzBiMzQ0YzFkOGJiMGNkNjkxMTNiZDI3YzY0OGFmYWI3NTJlMzgxYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTJlNzkyNjFhZDUxNDI5YjE5YzdiMDJiYzY2ZWVhM2YyZWU3NzdiY2E1NmQ1ZDMzZmFhY2RlYjc4MmQ0ZTIxNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGNhYzk0MzA5MjMwOTA2YzNkM2Q3M2Q1NGIxY2YzYzY0ZjFkZDA1Yzc1NTY1Mjc5NWFlNzk3NWI2NzUxNDczMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjVjNDljNzJhMDU5MGJhYTdkNzY4NmIxODFkZGI3NTdiMTFmNzA0YzQzNzA5NDc5ZjRhNWU3YzI5MzA1OGI5ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b91e450ad41d4a9282a24030c563ecae",
+      "statement": "Analysis processes run under the Node permission model with read access to the scanner, the parsers and rule files only.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/isolate.mjs#L56-L66",
+          "version": "repo-lines-v1:sha256:b6b252e84a7ecbbc38186d01d677275aaf44f4b16dfbf5b6694ce37f230a7e0a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhMjIwODQyY2NiMjU2MDNiOGM4OTE1MmUzYmU2ZWU5Njc0NjQzZGE5YzA3NmIyN2M0ZGNiODU3MzhhYjYwOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQxMmNhMzQ1Y2NmNzViZjljMDgwNmJjZTY5NWJlOGRlODA4Yjc5OTg0MjUxYTdhNTRkMjAyY2Y2MTAxZGQ0NTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjkyMDQwZTA5NWE5NGUyYWRhNzRlNDIxZjM3MTg3NTFhOTFhODEwYmZkNjZmNDhmNGU5MzljN2I3NDgwZWI2NzAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6Ijc1ODFkMmJlYjJmMzcxMWJhY2FiNjlkYTU2ODkxNGIwNjYwNDQwZDA3MDRmMGJmMTVmNDc2Yzk0YzYwNzdlMjMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_d98bd0555c1540a3b385c9f647e0f70f",
+      "statement": "A network namespace and resource limits are applied only on Linux when a probe succeeds.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/isolate.mjs#L34-L40",
+          "version": "repo-lines-v1:sha256:f0e5911738622c87cc7c869c8aeccfebefd17ede14fffe4539d3ba5488099e86:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTcxZDAzZDk1YTE3ZTBhNzU5ZjA1MjM1ZDYxNWQyMzYzMzIwYjg0YWJlZTdiMzU4NGI1OTY1YWRiNmQ4NWY1MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjM0YmE0NDc3ZDVhYzQ2N2JlZDdlMTYxNGZmNmRhNDMxNWFiMjJlMGM0ZjE1NTNlOThmNmZiOWFmOGI1NzI5MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGMzZDFjYmZkNmQxZDlkYzRiNzUzNWZlZWM5NTk3MTQ1ZTZiMTMxOGNiYTEzMzE4NTQ3MmEyYmU0ZGRmYWY4NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzhjMWQ4MGM1MzI2M2U3ZjA5YWQ3M2U2ZDllNGRlNGVlYWM2N2Y1NzYzMGVkOWQ0YjMwMjJiOTc3MzhmZmMxMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_98fd8f2d1cf7466eb27b66d96de641b1",
+      "statement": "A process that exceeds the deadline is killed and only its file is reported as failed.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/isolate.mjs#L127-L132",
+          "version": "repo-lines-v1:sha256:470bc7f0ce47f0d8cc316966335587be4c2242151c161cae739ba588e2a1820e:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ3Mzg4Zjg0OGY5Zjg4YzU2YTliYmM5YzE5NmFiNTg0Y2RkNDlkOGQzY2Q3OWVlZTgzMzU4N2NmOTA2YjYxNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTZmYTIxMjc4ZmZjZTdlYmMyODIxMzU3NWM0YmU1YjUzZjI2YTBmZjAxMGVmMjQ5ODViODkwYmNjMWZkYzI0ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjg0MTNhNjU0MzMzMThlNmMwYzQ2OTdmOGNlMmY1ZDkwNTk3M2UxZjJmZmE5ODBmZWNmYzFhY2E4NzE3YzRhZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmYwMDM3ZGYwZjA3NGJmMjNkNDZmNjA1MWEzNWUzZTMyMjVmMmI5MmQ1NDdkNDAxODc5MGEzOTQwY2ZkNGM4OSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f16278d89ff046ffb8747db418972b3e",
+      "statement": "The Python wrapper starts the bundled scanner with Node.js 22 or later.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner-python/src/unk_scanner/__init__.py#L21-L34",
+          "version": "repo-lines-v1:sha256:204228ba924f8e45ae70a9380195a154d5436ef3f3d0e727fb4fa4ee2e098447:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiOTM2NzdmMjEyZWE4MGMwNmMzNTg4ZTY0MGNkNDE3Y2NlNDFlYjhhMzlhMTBjOTJmMmYxYjgzMzIyY2MxZjMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU0MTFlMDFjOGM1ZjllZGExNjgxYmFiYzM5N2M4N2I5YjgyZTkwMGRiZTY5M2IxOGE1Y2E5Y2YwN2MzMzA1YzkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImYyZjQyNGRhMTMzNWUzMTdjY2YzMjQ5ZmYwNjBiMWE2Yjc1YjY3OWM2Yjc5MTE1Nzk1YmIyNWY4M2VmMmY3YjAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjZmMTk5ZWUyN2ZhMWNhYjY2YWIyOGI5OGQzOTVmZGQwZTljMDA5YWMzMGQwYTA5Nzg4OThhNGM2NGJhYWUzMDAifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:14:52.611Z"
+  }
+}

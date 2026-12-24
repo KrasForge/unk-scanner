@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:5bdba32e9d9813fad629105f34422cfc8d2ddd1b55afaebd809035c874842c1f",
+  "claims": [
+    {
+      "id": "claim_e0d650fff2da455698ab6d268452cde3",
+      "statement": "SARIF help links are built from this page's address and the rule id.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/sarif.mjs#L22-L22",
+          "version": "repo-lines-v1:sha256:a969ab4197501adbf3756d96a909b00cdc47ac96bb2d6ee18177c650ffe9226a:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTk2OWFiNDE5NzUwMWFkYmYzNzU2ZDk2YTkwOWIwMGNkYzQ3YWM5NmJiMmQ2ZWUxODE3N2M2NTBmZmU5MjI2YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTk2OWFiNDE5NzUwMWFkYmYzNzU2ZDk2YTkwOWIwMGNkYzQ3YWM5NmJiMmQ2ZWUxODE3N2M2NTBmZmU5MjI2YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTYxNzMwMGRlOWJiYjE2Zjk4OTg2NGNkYzQ2YTZlMjE2ZmVkNDMzNjk0NGUzMGVkNmZhYTIyMzVjNTc3N2I5ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjUwYmZmZDc1ZThkNTRhYTZkNWZjMjk2YjNhNDE5ZjU4NjZlYTMyOGZkYjU5MDIxNTE5ODY5ZjdiNTFmNjY2NCJ9"
+        },
+        {
+          "resource": "repo://packages/unk-scanner/src/sarif.mjs#L6-L6",
+          "version": "repo-lines-v1:sha256:de9b14c4fbf2c58c76ba1e665e4b873b4c18f663bbb9366387bdebb28e29c812:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGU5YjE0YzRmYmYyYzU4Yzc2YmExZTY2NWU0Yjg3M2I0YzE4ZjY2M2JiYjkzNjYzODdiZGViYjI4ZTI5YzgxMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGU5YjE0YzRmYmYyYzU4Yzc2YmExZTY2NWU0Yjg3M2I0YzE4ZjY2M2JiYjkzNjYzODdiZGViYjI4ZTI5YzgxMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODQ3YTAzYzI1ZWQ1ODNlYzAzNGMwNGMyYzNkMjdhNjk2MTNiMjE0MTEyOWNmYWYxMjkwZDJkOWNkNmRhYWM2MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2ZlNDIzY2IzOWY1YTI1NTMyMDk1NDBjMWMzMzg3YjMyMjU0NTVkY2FjOWZmODI0ZWQwZmMwMjUxZmJkM2Y2MCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_9428834498ad4078b89b563a8784ae4b",
+      "statement": "A clipboard command is an error with a copy handler, verification wording or a strong indicator, and otherwise a warning.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/rules/clipboard.mjs#L21-L21",
+          "version": "repo-lines-v1:sha256:6047d46d63d5b5ec74e1ea09951900f43135911d88496e6f7e5f83e73457e9af:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjA0N2Q0NmQ2M2Q1YjVlYzc0ZTFlYTA5OTUxOTAwZjQzMTM1OTExZDg4NDk2ZTZmN2U1ZjgzZTczNDU3ZTlhZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjA0N2Q0NmQ2M2Q1YjVlYzc0ZTFlYTA5OTUxOTAwZjQzMTM1OTExZDg4NDk2ZTZmN2U1ZjgzZTczNDU3ZTlhZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjU1ZmNiNjQ3ZmIwZjM4NmM1YzI2NDVkNDE4NzgyYWFhNGU2YzJiNTYzODg5OTEyZjViMTc1MjJhYmJlNjAxOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWYwMjc1Y2FhODZkODE5ZTI4YmEzNGNhZDJlMDBiZmExMWMwMmM2ODRlMmI4NjQ4OGVmNDk0Zjk5ZTM5MGJmYSJ9"
+        },
+        {
+          "resource": "repo://packages/unk-scanner/src/rules/clipboard.mjs#L73-L74",
+          "version": "repo-lines-v1:sha256:976a511aa78d793e90986becfff997407b6af09f4fbae575987bcaee7fa1037b:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDUwNjU5NTgxZjlhYWVmYzFkZjI0YWI0ZGJmOWZjYjA0MjQ3MjdmYzNiYmNjNmRmNjljYjI2NWY4MmE3ZGFlNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2M1NmQwYWEzZjhkYjE0ZGE5MDNlM2FkZDE4Zjc5YmQ3YTMxZDY5YjM2Y2FlZDczYmFiYzA3YzU2ZmE0MzcyNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDEwZWU2OGJhNzJmZjkzNGVjYjRhOTRmMzcwNDg1MjU5MjMyMjEzMTU3MmE5ODBiMjI2ODczYjg4OWMyMDRhNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmU5ODE0MzQ2MjIxNTAyMzBjYjU2Y2U2ZWVjNjU3MDE1MmVjNzVkZGI5ODQ2ZGFjOGY1Nzk0ZDkwN2Q4NWE3NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_027c2989d09d49099153c2738987056e",
+      "statement": "An Electron launch goes up one severity level when the launching code hides execution.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/rules/electron.mjs#L139-L141",
+          "version": "repo-lines-v1:sha256:f3a8a06dc8b6df9213d0a7d63d9e0c687a163165a8e19aebd74961f4bad4a0f1:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZmVmMTJlMGYzZDYxNjNkZTQ2NjcwMTFkZmI3YmQ2YzJiMzY2ZDBiMTg3YmI5OTE1MDA4NTM5YTU4N2JhZmZhNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGQwNTJhM2UwZGVjNzQ4MGFlZTU2ZmE4NDBmN2UzNzNiOTAzNjg2ZTRmMDQ1NDIxNjczNGQ4NDkwZmU0NDkwYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjllY2VjNGViODQ4ODFmNjU0OTE5NjgwMTQwODAwMTVlMmQzNWI5Mjk2MmQ1OGQ1N2FmMDJmMDBlNGRmOTYyYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGQzZWJlYmNmMGUxNmIzNWUwNTc1MWQwODNkYzAzMDU0M2FjZjY3NDg5MjM5MDA1ZmRkOTU1YTZkYjkwZDQ0YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ddfe6f19f2054add94c1c44f044c11be",
+      "statement": "A detached, windowless launch is not escalated when it starts process.execPath.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/rules/electron.mjs#L49-L54",
+          "version": "repo-lines-v1:sha256:8f74e447f6d873f97f6205faac54e3b1ab94dc7261a8d392685de7fe350f8987:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODE5ODc3OGQxOWI0ZmFiMmZlMmIwNTE5Y2I3YzY4MzBiMWI2NTYzYmFlZjBjMWM1MWY2NjZmZjJmMThkMjNiMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDk4MGJjNTQ1MDI4YTBmY2FmYjI4ZWNmY2U4NzUzMWUwYjcwMDFhZmFjZjU3YmJkY2FkM2Q1ZTc3NDQ5MGMxOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGU3YmEyZDczY2FjMzNmM2EwODgxZTNiNDU2NWQ2NjM4MGU0NWJkOWU5ZDhhYzBhMzlmYjgzZTJmOTY4NTVkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWI5MzVhZGM3NmZkZjlkZDViM2VlYjhlZDkzYTU0YTZhYjU1MTE0YWRkZTJhMDZiMDhiOTU1YWJjYzI5MWIyOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fb2412622f024c53924e26d9cfbc69ce",
+      "statement": "Custom rule modules are imported in the command line's own process as well as in the analysis process.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/child.mjs#L7-L10",
+          "version": "repo-lines-v1:sha256:b4b7ed14357563707f47c6fc659d2c5377129895cbca6095204e86d2d042dd5f:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzIzNzlhMjQ5YWMwNTU2MDFlNTQ2NWM2OTA5NjFmMzI0YjQ1ZjgzNTY1ODU0OGVlYTEyMmU2MjNiYmRhZWZhZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNThjY2Y5NzU0YTUyNmJkOGIyMzNjYWY1MTZjMTM5ZTlhZjFhODA4MTViMTBhZjRjMWNhOTgxN2JlYjA4MWQxMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGYyMzEzYjI1MzgzYjFjYTIxYmZiNmY5ZThiNzUyYTM4M2FmMjZjNGE5OTZlM2Y3MjkyNjg0ZGViODg2YmQyYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWQ4YzVmYTgyOTgxYzVkMjcwOGIwNTNiNjE4YTQ1ZGMxMzg0ZmNjODhlZGJjN2UxM2FkNjYzYzUyNTM3ZGE0OSJ9"
+        },
+        {
+          "resource": "repo://packages/unk-scanner/src/cli.mjs#L167-L173",
+          "version": "repo-lines-v1:sha256:a53abc289f02adceecad5c9ec96181e5f5c2cf8f0e57ef04b13b21fe09e44be1:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMThmYzAxMmZiNGRmNGUxY2Q4MmU3NDI5YWE3ZDAwZWU1OWVhYmJkMGMyZmM3ZDNiMzc1ZTU1ZTM0YzIzMzdiNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjU1MGM0OTI4NWE5YTI4MmZhNGVlM2U4NTJlYzU5MDFkOTI1Mjk2NjVjY2QxY2RlMDJlMWY3NDI4Y2IxZWI3YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmI1ODBlOTY0ZjgzYTQ3M2Y0M2Q0NDM4NDYyOTQ5ZDY4YjU2MDBmZGE3ODdmMTYzNzQ1ZDAwZGU4OWNiZjM2YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmU1MzE1NGZmZGRlMjJmYjc1YmI2M2I1MmRlNDhjMTkwZGM5MDFiODMzMDE5M2JhZWE5Yzc0MWFiMmZhOGI2ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_12c090a4103d496594f247c952f836fd",
+      "statement": "Only configuration files at the root of a folder are read, from a fixed list and code-workspace files.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/config.mjs#L201-L215",
+          "version": "repo-lines-v1:sha256:119ee33901e7a64f4a5256b2350c028bcdcc4d0f78e5787d5d1c9e4326bab9cd:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3NTg5YmMzNWI5MzUzODU3ZWJlN2IyZDA1Y2U0NzlkNTM2Y2ZkMDQ0YjQ1ODBkZjcxYWQyMzMzN2UwYmVlOGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIwMmQyYzBkNmRjNWU3NGQ5MmZhMTRiOTFkYmVhMjY0MDkwYmViMzVmZGI5MTg4ZDliMzQxMTgxZGNlOWY0Y2UiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZiNTgwZTk2NGY4M2E0NzNmNDNkNDQzODQ2Mjk0OWQ2OGI1NjAwZmRhNzg3ZjE2Mzc0NWQwMGRlODljYmYzNmEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdiZGRmYjk4MTg4YjRlNGQyNjA1MDQ5MzljN2RjN2ZhYzMxMDc4NTFmZjA1YWZiNjY5MDMzODk3Njg2YTIxMDYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_186c911514d24685a748980991ea0757",
+      "statement": "A devcontainer command is an error if it is risky, and initializeCommand is at least a warning.",
+      "evidence": [
+        {
+          "resource": "repo://packages/unk-scanner/src/config.mjs#L166-L166",
+          "version": "repo-lines-v1:sha256:579bb135e705232b8f9550f8bf8e2bc0bbd86125647e50cf6f245f24eb857e08:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTc5YmIxMzVlNzA1MjMyYjhmOTU1MGY4YmY4ZTJiYzBiYmQ4NjEyNTY0N2U1MGNmNmYyNDVmMjRlYjg1N2UwOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTc5YmIxMzVlNzA1MjMyYjhmOTU1MGY4YmY4ZTJiYzBiYmQ4NjEyNTY0N2U1MGNmNmYyNDVmMjRlYjg1N2UwOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmU2OTg3NDI1MzVjNTcwOTg2NzJkZmRkNmU5MDJmNjFjY2IzZjQzMjdkZDA0Njk1NGFhZmZkNWQxMGQ0MzY3ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjNmZDFjODljMDRlNWEwN2EwMTJiMzVmMjJiYjAyOWMwZDA2YWQ3NDRjOWI2ZDgyYWZjZDZlZTE1NzE4YzY1ZiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:14:52.611Z"
+  }
+}

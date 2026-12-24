@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/docs/ci.md": {
+      "pageVersion": "sha256:c1ab5af794cf25bd08cb1d057b6ee2cab4c6b0f32b5cf568aafcc311f6e7f686",
+      "completedBy": "claude-code",
+      "completedRunId": "69642dc5-779f-44fc-ac26-9d380d6c273b",
+      "gitHead": "4bcd48824f0b203a8bdebb86731910490fb6961b",
+      "sourceFingerprint": "sha256:fda81cd8606cc69f2c37bddfe9b0ede5185870d0eb875a71203cdbb74bc86bcf"
+    },
+    "/docs/coverage-map.md": {
+      "pageVersion": "sha256:31f909ad01bb3e9f882da1130ccc55f376fee1aeaa203ffefebf362203ca3665",
+      "completedBy": "claude-code",
+      "completedRunId": "69642dc5-779f-44fc-ac26-9d380d6c273b",
+      "gitHead": "4bcd48824f0b203a8bdebb86731910490fb6961b",
+      "sourceFingerprint": "sha256:fda81cd8606cc69f2c37bddfe9b0ede5185870d0eb875a71203cdbb74bc86bcf"
+    },
+    "/docs/design.md": {
+      "pageVersion": "sha256:e6f260fdf479035b430e7e31e2e898dce14194fcb4de19f7e52a1486822043b2",
+      "completedBy": "claude-code",
+      "completedRunId": "69642dc5-779f-44fc-ac26-9d380d6c273b",
+      "gitHead": "4bcd48824f0b203a8bdebb86731910490fb6961b",
+      "sourceFingerprint": "sha256:fda81cd8606cc69f2c37bddfe9b0ede5185870d0eb875a71203cdbb74bc86bcf"
+    },
+    "/docs/detection-notes.md": {
+      "pageVersion": "sha256:4f83fabb7066dc9e7752f2d921c29fd4360c56f7aa46df8089edd6c807cf6d9e",
+      "completedBy": "claude-code",
+      "completedRunId": "69642dc5-779f-44fc-ac26-9d380d6c273b",
+      "gitHead": "4bcd48824f0b203a8bdebb86731910490fb6961b",
+      "sourceFingerprint": "sha256:fda81cd8606cc69f2c37bddfe9b0ede5185870d0eb875a71203cdbb74bc86bcf"
+    },
+    "/docs/quickstart.md": {
+      "pageVersion": "sha256:414ea7d0efd268627ecc1c9a732e931b7b57a7db6bb97bedc8ffc302d8617e13",
+      "completedBy": "claude-code",
+      "completedRunId": "69642dc5-779f-44fc-ac26-9d380d6c273b",
+      "gitHead": "4bcd48824f0b203a8bdebb86731910490fb6961b",
+      "sourceFingerprint": "sha256:fda81cd8606cc69f2c37bddfe9b0ede5185870d0eb875a71203cdbb74bc86bcf"
+    },
+    "/docs/rules.md": {
+      "pageVersion": "sha256:5bdba32e9d9813fad629105f34422cfc8d2ddd1b55afaebd809035c874842c1f",
+      "completedBy": "claude-code",
+      "completedRunId": "69642dc5-779f-44fc-ac26-9d380d6c273b",
+      "gitHead": "4bcd48824f0b203a8bdebb86731910490fb6961b",
+      "sourceFingerprint": "sha256:fda81cd8606cc69f2c37bddfe9b0ede5185870d0eb875a71203cdbb74bc86bcf"
+    },
+    "/docs/testing-and-release.md": {
+      "pageVersion": "sha256:29893c5164cf858b861ab038ac37577ad7b20fda9ceabdfe4cfdca9e90535242",
+      "completedBy": "claude-code",
+      "completedRunId": "69642dc5-779f-44fc-ac26-9d380d6c273b",
+      "gitHead": "4bcd48824f0b203a8bdebb86731910490fb6961b",
+      "sourceFingerprint": "sha256:fda81cd8606cc69f2c37bddfe9b0ede5185870d0eb875a71203cdbb74bc86bcf"
+    }
+  }
+}

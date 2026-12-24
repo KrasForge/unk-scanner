@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:29893c5164cf858b861ab038ac37577ad7b20fda9ceabdfe4cfdca9e90535242",
+  "claims": [
+    {
+      "id": "claim_d572c2d08c064083b80aaf8b2e547d97",
+      "statement": "The package check compares the packed files with a fixed list.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/verify-package.mjs#L15-L20",
+          "version": "repo-lines-v1:sha256:63a37c07036ba0b99423eaddcc61abf7e5991a488fa5c82365a207e19bad60f0:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWM5YzQ4OGIwNjIxYWYzYjUzNmJlNmNjZTY1OWQyNzkzYjJhMGUzOWNlYzFhNTU5NjJiY2FiNWRkMGJjODZlNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDRjOTc1MmI5ZDFiZmNkN2VmMDY0NDBmMTA0ZTAyMzk5NzM2ZmNjMWIzYmRmNDBlMGIwNGJkNDIyZTlmYjliMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGMyYzM5NWE4NDRiYzQ4ZTBlNzgyNzZhNTE1MGE0MDNkMmFlMmFkMWUzY2ZjZTkwMjk0NzM4ZjQxN2MzNDUwMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjRmYWZiMzQ4ZmRkNjIzMDY4NzcwZThmNzU5NjJhM2EzM2NhYTlkYTczM2NjNzEyMzBhZDAxMTlmM2U2YWQ4ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3f062f003ab74be8afa36fb5b158dbcf",
+      "statement": "Preparing the Python package copies the scanner and fails on an unexpected Acorn version.",
+      "evidence": [
+        {
+          "resource": "repo://scripts/prepare-python.mjs#L10-L18",
+          "version": "repo-lines-v1:sha256:6a9a086cfe461a908e68c122f94d3c44b52f2239cb0c75e484892e740952c3f3:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjNmZmZlNzAwM2JlZDRkNDZhOWRlZWNkMWUyNjMwZGEzYjIxM2NiYjY4OWM4OTJlMmQ2YWJlM2VjNDk4NGIwOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTg5YTNkMTJhZTZhMDBjZDdhOTAwYzYyOTVkNDMyNmQ3MDU2NzhkMmU3OGQ4ZTNhMjQ5MzEwMjI3ZGYwMzk3YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGM3NzA5ZmMxZTY5MGJjNTdkYzA1MDM5ZTI3MTE4YTBjY2ExYTdlZWE5MGFjZTYzY2JlN2QwYjFlZGE0OTdhNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjBkYmZmOGY2M2FkMTBiNjk4ZmFlZDRhYjU4NWUxNWI4OGJkMjQyMzNjYTkyNWRkMjQ4Mzg4ZmJmNTFmNDBjZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:14:52.611Z"
+  }
+}
