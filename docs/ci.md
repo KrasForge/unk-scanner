@@ -1,8 +1,20 @@
+---
+type: guide
+title: "CI and code scanning"
+description: "A GitHub workflow with code scanning, a check before a commit, and what the scan can and cannot promise there."
+tags: ["ci", "sarif", "github", "pre-commit"]
+verified:
+  - by: openwiki/0.11.0
+    at: 2026-12-24T00:14:52.611Z
+sources:
+  - id: openwiki-source-2319809460af5fa7e8ad056f
+    resource: repo://packages/unk-scanner/src/sarif.mjs
+generated: { by: "claude-code", at: "2026-12-24T00:14:52.611Z" }
+---
+
 # CI and code scanning
 
-`unk-scanner --format sarif` writes SARIF 2.1.0. GitHub code scanning shows the results as alerts with rule descriptions, ATT&CK tags, `security-severity` scores, file paths and lines. Files that could not be analysed are listed as tool execution notifications rather than dropped.
-
-## GitHub Actions
+With `--format sarif` the findings appear as alerts in GitHub.
 
 ```yaml
 name: unk-scanner
@@ -27,26 +39,25 @@ jobs:
           category: unk-scanner
 ```
 
-`--fail-on error` fails the job on error-level findings; use `warning` for a stricter gate or `none` to report only. The upload step runs even when the gate fails, so the alerts are visible. Directories are searched for JavaScript, TypeScript and JSX files (`.js`, `.mjs`, `.cjs`, `.jsx`, `.ts`, `.mts`, `.cts`, `.tsx`; not `.d.ts`), and `node_modules` is skipped unless `--include-node-modules` is given. To check vendored dependencies or an unpacked VSIX, pass that directory with the flag.
+- `--fail-on error` stops the job for errors only. `--fail-on none` only reports.
+- The upload has `if: always()`, so the alerts are there when the job fails.
+- Files that could not be read are listed in the SARIF file as notifications, not as alerts. Add `--strict` if they
+  should fail the job.
+- Dependencies are not scanned unless you add `--include-node-modules`.
+- A fingerprint holds the hash of the whole file. After any change to a file, GitHub can show its alerts as new.
 
-## Pre-commit
+## Before a commit
 
 ```sh
 #!/bin/sh
-# .git/hooks/pre-commit
-files=$(git diff --cached --name-only --diff-filter=ACM | grep -E '\.(c|m)?js$')
+files=$(git diff --cached --name-only --diff-filter=ACM | grep -E '\.(c|m)?(js|ts)x?$')
 [ -z "$files" ] && exit 0
 unk-scanner --fail-on error $files > /dev/null
 ```
 
-## Exit codes
+This simple form does not work for names with spaces.
 
-| Code | Meaning |
-| --- | --- |
-| 0 | Analysis completed; no finding reached `--fail-on` |
-| 1 | A finding reached the `--fail-on` level |
-| 2 | Invalid arguments, no file could be analysed, or `--strict` with any analysis error |
+## Isolation
 
-## Isolation in CI
-
-Each file is parsed in a separate Node process under the permission model, with no write, child-process, worker or addon access and reads limited to the scanner's code. On Linux the process is also given an empty network namespace and rlimits when the runner allows unprivileged user namespaces. The `isolation` object in JSON output, and the SARIF invocation properties, record what was applied. Some hosted runners restrict user namespaces; the scan still runs, without the network namespace.
+Some hosted runners do not allow a separate network namespace. The scan runs anyway, without that layer, and the report
+says so under `isolation`. See [Design](design.md).
